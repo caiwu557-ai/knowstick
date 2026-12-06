@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "caiwu557-ai"
+  },
+  "description": "知识体验设计：将枯燥、难懂、难记的知识转化为可理解、可准确提取、可应用的学习体验。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Read"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "使用 teach 教我接下来提供的知识点。",
+          "用邪修记忆法帮我记住这组医学术语，确保科学准确。",
+          "考我刚学过的知识，一次一题，不提前给答案。"
+        ],
+        "developerName": "caiwu557-ai",
+        "displayName": "KNOWSTICK · 知识体验设计",
+        "longDescription": "基于学习科学的纯对话教学协议，按知识类型选择真实机制、趣味编码、准确术语还原、主动提取与迁移训练。",
+        "shortDescription": "将枯燥知识讲明白、记准确、用得上"
+      }
+    }
+  },
+  "keywords": [
+    "education",
+    "learning",
+    "memory",
+    "medical-education",
+    "teaching"
+  ],
+  "name": "knowstick",
+  "version": "0.1.0"
+}
