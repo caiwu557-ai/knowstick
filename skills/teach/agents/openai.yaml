@@ -1,0 +1,4 @@
+interface:
+  display_name: "teach · 知识体验设计"
+  short_description: "把枯燥知识讲明白、记准确、用得上"
+  default_prompt: "使用 $teach 教我接下来提供的知识。选择最合适的真实机制、趣味编码和记忆线索，并检验我的独立记忆与推理。"
